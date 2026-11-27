@@ -1,0 +1,27 @@
+[
+  {
+    "Texto": "Recebeu 50 euros de apoio local.",
+    "Tipo": 0,
+    "Valor": 50
+  },
+  {
+    "Texto": "Pagou 50 euros de despesas administrativas.",
+    "Tipo": 1,
+    "Valor": 50
+  },
+  {
+    "Texto": "Recebeu 200 euros de reembolso municipal.",
+    "Tipo": 0,
+    "Valor": 200
+  },
+  {
+    "Texto": "V\u00E1 para a pris\u00E3o.",
+    "Tipo": 2,
+    "Valor": 0
+  },
+  {
+    "Texto": "Recebeu uma carta para sair gratuitamente da pris\u00e3o.",
+    "Tipo": 4,
+    "Valor": 0
+  }
+]

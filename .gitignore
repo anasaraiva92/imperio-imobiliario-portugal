@@ -1,0 +1,49 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+# Compilacao
+[Bb]in/
+[Oo]bj/
+Debug/
+Release/
+TestResults/
+# Dados pessoais dos jogadores
+Data/Perfis/
+Data/Guardados/
+Data/Relatorios/
+Data/Logs/
+# Logs e ficheiros temporarios
+*.log
+*.tmp
+*.bak
+*.bak_*
+*.backup
+# Configuracoes privadas
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+# Ficheiros comprimidos
+*.rar
+*.zip
+*.7z
+# Ficheiros do sistema operativo
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Automated tests and generated binaries
+Execucoes/
+Bibliotecas/
+*.dll
+*.exe
+*.pdb
+**/Data/Perfis/
+**/Data/Guardados/
+**/Data/Relatorios/
+**/Data/Logs/
